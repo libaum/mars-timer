@@ -10,7 +10,14 @@ flutter run
 flutter test
 flutter analyze
 flutter pub run flutter_launcher_icons   # after changing assets/icon/app_icon.png
+# Store screenshots as goldens, offline → ../graphix/apps/timer/screenshots/
+flutter test --update-goldens store_screenshots/
 ```
+
+Store screenshots (`store_screenshots/`, not part of `flutter test`): the real
+timer with an in-memory session history (`seedTestData`) and no sound, on the
+phone from `../graphix/tools/store_phone.dart`. Then re-render the deck with
+`/usr/bin/python3 ../graphix/tools/make_slides_v2.py ../graphix/apps/timer/store.yaml`.
 
 ## Deviations from the Mars standard
 
