@@ -39,7 +39,7 @@ dependencies:
   wakelock_plus: ^1.4.0
   path: ^1.9.1
   sqflite_common_ffi: ^2.4.0+2
-  flutter_foreground_task: ^8.0.0
+  flutter_foreground_task: ^11.0.3
 
 dev_dependencies:
   flutter_test:

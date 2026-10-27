@@ -20,6 +20,11 @@ class ForegroundService {
         eventAction: ForegroundTaskEventAction.nothing(),
         autoRunOnBoot: false,
         allowWakeLock: true,
+        // The timer lives in the app process: a restarted service would show
+        // a countdown nothing drives, and one outliving a swiped-away app a
+        // stale one.
+        allowAutoRestart: false,
+        stopWithTask: true,
       ),
     );
   }
