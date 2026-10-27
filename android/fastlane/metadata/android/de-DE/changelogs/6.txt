@@ -1,0 +1,2 @@
+Der Timer läuft jetzt zuverlässig im Hintergrund weiter, auch bei ausgeschaltetem Bildschirm.
+Technische Aktualisierungen.

@@ -1,0 +1,2 @@
+The timer now keeps running reliably in the background, even with the screen off.
+Under-the-hood updates.
