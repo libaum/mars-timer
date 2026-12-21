@@ -1,0 +1,20 @@
+{
+  "@@locale": "hi",
+  "prepDelay": "{seconds}से. अंतराल",
+  "addPrepDelay": "+ अंतराल",
+  "overtimeShort": "OT",
+  "minutesSuffix": "मि.",
+  "discard": "हटाएँ",
+  "save": "सेव करें",
+  "clear": "रीसेट करें",
+  "statsEmptyTitle": "अभी तक ध्यान सत्र नहीं हुआ",
+  "statsEmptyHint": "पहला ध्यान सत्र शुरू करें",
+  "statsDaysMeditated": "{count, plural, =1{ध्यान का दिन} other{ध्यान के दिन}}",
+  "statsMinutes": "{count, plural, =1{मिनट} other{मिनट}}",
+  "statsLast30Days": "पिछले 30 दिन",
+  "notificationPreparing": "तैयारी…",
+  "notificationRemaining": "{time} बाकी",
+  "notificationPreparingRemaining": "तैयारी · {time} बाकी",
+  "notificationComplete": "ध्यान सत्र पूरा हुआ",
+  "notificationPaused": "रुका हुआ"
+}

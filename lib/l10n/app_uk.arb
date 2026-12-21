@@ -1,0 +1,20 @@
+{
+  "@@locale": "uk",
+  "prepDelay": "затримка {seconds} с",
+  "addPrepDelay": "+ затримка",
+  "overtimeShort": "OT",
+  "minutesSuffix": "хв",
+  "discard": "видалити",
+  "save": "зберегти",
+  "clear": "скинути",
+  "statsEmptyTitle": "сеансів ще немає",
+  "statsEmptyHint": "можна почати медитувати",
+  "statsDaysMeditated": "{count, plural, one{день медитації} few{дні медитації} many{днів медитації} other{дня медитації}}",
+  "statsMinutes": "{count, plural, one{хвилина} few{хвилини} many{хвилин} other{хвилини}}",
+  "statsLast30Days": "за останні 30 днів",
+  "notificationPreparing": "Підготовка…",
+  "notificationRemaining": "Залишилося {time}",
+  "notificationPreparingRemaining": "Підготовка · залишилося {time}",
+  "notificationComplete": "Сеанс завершено",
+  "notificationPaused": "На паузі"
+}

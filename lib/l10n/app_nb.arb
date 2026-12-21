@@ -1,0 +1,20 @@
+{
+  "@@locale": "nb",
+  "prepDelay": "{seconds} s forsinkelse",
+  "addPrepDelay": "+ forsinkelse",
+  "overtimeShort": "OT",
+  "minutesSuffix": "min",
+  "discard": "ikke lagre",
+  "save": "lagre",
+  "clear": "nullstill",
+  "statsEmptyTitle": "ingen økter ennå",
+  "statsEmptyHint": "klar for din første meditasjonsøkt?",
+  "statsDaysMeditated": "{count, plural, =1{meditasjonsdag} other{meditasjonsdager}}",
+  "statsMinutes": "{count, plural, =1{minutt} other{minutter}}",
+  "statsLast30Days": "siste 30 dager",
+  "notificationPreparing": "Forbereder…",
+  "notificationRemaining": "{time} igjen",
+  "notificationPreparingRemaining": "Forbereder · {time} igjen",
+  "notificationComplete": "Økt fullført",
+  "notificationPaused": "Satt på pause"
+}

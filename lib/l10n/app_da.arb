@@ -1,0 +1,20 @@
+{
+  "@@locale": "da",
+  "prepDelay": "pause på {seconds} s",
+  "addPrepDelay": "+ pause",
+  "overtimeShort": "OT",
+  "minutesSuffix": "min",
+  "discard": "kassér",
+  "save": "gem",
+  "clear": "ryd",
+  "statsEmptyTitle": "ingen meditationer endnu",
+  "statsEmptyHint": "tid til din første meditation",
+  "statsDaysMeditated": "{count, plural, =1{meditationsdag} other{meditationsdage}}",
+  "statsMinutes": "{count, plural, =1{minut} other{minutter}}",
+  "statsLast30Days": "seneste 30 dage",
+  "notificationPreparing": "Forbereder…",
+  "notificationRemaining": "{time} tilbage",
+  "notificationPreparingRemaining": "Forbereder · {time} tilbage",
+  "notificationComplete": "Meditationen er slut",
+  "notificationPaused": "Sat på pause"
+}

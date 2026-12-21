@@ -1,0 +1,20 @@
+{
+  "@@locale": "zh_Hant",
+  "prepDelay": "開始前延遲{seconds}秒",
+  "addPrepDelay": "+ 開始前延遲",
+  "overtimeShort": "超時",
+  "minutesSuffix": "分",
+  "discard": "捨棄",
+  "save": "儲存",
+  "clear": "重設",
+  "statsEmptyTitle": "尚無冥想紀錄",
+  "statsEmptyHint": "開始第一次冥想",
+  "statsDaysMeditated": "{count, plural, =1{冥想天數} other{冥想天數}}",
+  "statsMinutes": "{count, plural, =1{分鐘} other{分鐘}}",
+  "statsLast30Days": "最近 30 天",
+  "notificationPreparing": "準備中…",
+  "notificationRemaining": "剩餘 {time}",
+  "notificationPreparingRemaining": "準備中 · 剩餘 {time}",
+  "notificationComplete": "冥想完成",
+  "notificationPaused": "暫停中"
+}

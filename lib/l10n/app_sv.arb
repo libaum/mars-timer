@@ -1,0 +1,20 @@
+{
+  "@@locale": "sv",
+  "prepDelay": "{seconds} s fördröjning",
+  "addPrepDelay": "+ fördröjning",
+  "overtimeShort": "OT",
+  "minutesSuffix": "min",
+  "discard": "släng",
+  "save": "spara",
+  "clear": "återställ",
+  "statsEmptyTitle": "inga pass ännu",
+  "statsEmptyHint": "börja meditera",
+  "statsDaysMeditated": "{count, plural, =1{meditationsdag} other{meditationsdagar}}",
+  "statsMinutes": "{count, plural, =1{minut} other{minuter}}",
+  "statsLast30Days": "senaste 30 dagarna",
+  "notificationPreparing": "Förbereder…",
+  "notificationRemaining": "{time} kvar",
+  "notificationPreparingRemaining": "Förbereder · {time} kvar",
+  "notificationComplete": "Passet är klart",
+  "notificationPaused": "Pausad"
+}

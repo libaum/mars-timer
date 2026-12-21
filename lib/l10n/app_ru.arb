@@ -1,0 +1,20 @@
+{
+  "@@locale": "ru",
+  "prepDelay": "задержка {seconds} с",
+  "addPrepDelay": "+ задержка",
+  "overtimeShort": "OT",
+  "minutesSuffix": "мин",
+  "discard": "удалить",
+  "save": "сохранить",
+  "clear": "сбросить",
+  "statsEmptyTitle": "сеансов пока нет",
+  "statsEmptyHint": "можно начать первую медитацию",
+  "statsDaysMeditated": "{count, plural, one{день медитации} few{дня медитации} many{дней медитации} other{дней медитации}}",
+  "statsMinutes": "{count, plural, one{минута} few{минуты} many{минут} other{минут}}",
+  "statsLast30Days": "за последние 30 дней",
+  "notificationPreparing": "Подготовка…",
+  "notificationRemaining": "Осталось {time}",
+  "notificationPreparingRemaining": "Подготовка · осталось {time}",
+  "notificationComplete": "Сеанс завершён",
+  "notificationPaused": "На паузе"
+}

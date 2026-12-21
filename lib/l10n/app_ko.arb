@@ -1,0 +1,20 @@
+{
+  "@@locale": "ko",
+  "prepDelay": "시작 전 {seconds}초 대기",
+  "addPrepDelay": "+ 시작 전 대기",
+  "overtimeShort": "초과",
+  "minutesSuffix": "분",
+  "discard": "저장 안 함",
+  "save": "저장",
+  "clear": "초기화",
+  "statsEmptyTitle": "아직 명상 기록이 없어요",
+  "statsEmptyHint": "첫 명상을 시작해 보세요",
+  "statsDaysMeditated": "{count, plural, other{명상한 날}}",
+  "statsMinutes": "{count, plural, other{분}}",
+  "statsLast30Days": "최근 30일",
+  "notificationPreparing": "준비 중…",
+  "notificationRemaining": "{time} 남음",
+  "notificationPreparingRemaining": "준비 중 · {time} 남음",
+  "notificationComplete": "명상 세션 완료",
+  "notificationPaused": "일시중지"
+}

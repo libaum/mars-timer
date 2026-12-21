@@ -1,5 +1,6 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
+import 'package:mars_timer/l10n/l10n.dart';
 import 'package:provider/provider.dart';
 import '../providers/timer_provider.dart';
 import '../theme/app_theme.dart';
@@ -31,7 +32,9 @@ class StatisticsScreen extends StatelessWidget {
                         onTap: provider.seedTestData,
                         child: Padding(
                           padding: const EdgeInsets.symmetric(
-                              horizontal: 16, vertical: 8),
+                            horizontal: 16,
+                            vertical: 8,
+                          ),
                           child: Text(
                             'seed',
                             style: AppTheme.outfitLight.copyWith(
@@ -46,7 +49,9 @@ class StatisticsScreen extends StatelessWidget {
                         onTap: provider.clearAllSessions,
                         child: Padding(
                           padding: const EdgeInsets.symmetric(
-                              horizontal: 16, vertical: 8),
+                            horizontal: 16,
+                            vertical: 8,
+                          ),
                           child: Text(
                             'clear',
                             style: AppTheme.outfitLight.copyWith(
@@ -88,7 +93,7 @@ class StatisticsContent extends StatelessWidget {
               mainAxisSize: MainAxisSize.min,
               children: [
                 Text(
-                  'no sessions yet',
+                  context.l10n.statsEmptyTitle,
                   style: AppTheme.outfitLight.copyWith(
                     fontSize: 20,
                     color: AppTheme.gray,
@@ -96,7 +101,7 @@ class StatisticsContent extends StatelessWidget {
                 ),
                 const SizedBox(height: 12),
                 Text(
-                  'start your first meditation',
+                  context.l10n.statsEmptyHint,
                   style: AppTheme.outfitLight.copyWith(
                     fontSize: 13,
                     color: AppTheme.darkGray,
@@ -128,8 +133,14 @@ class StatisticsContent extends StatelessWidget {
               Row(
                 mainAxisAlignment: MainAxisAlignment.spaceEvenly,
                 children: [
-                  _StatCell(value: '$totalDays', label: 'days meditated'),
-                  _StatCell(value: '$totalMinutes', label: 'minutes'),
+                  _StatCell(
+                    value: '$totalDays',
+                    label: context.l10n.statsDaysMeditated(totalDays),
+                  ),
+                  _StatCell(
+                    value: '$totalMinutes',
+                    label: context.l10n.statsMinutes(totalMinutes),
+                  ),
                 ],
               ),
 
@@ -146,7 +157,7 @@ class StatisticsContent extends StatelessWidget {
               const SizedBox(height: 8),
 
               Text(
-                'last 30 days',
+                context.l10n.statsLast30Days,
                 style: AppTheme.outfitLight.copyWith(
                   fontSize: 11,
                   letterSpacing: 1,
@@ -219,7 +230,9 @@ class DailyBarChartPainter extends CustomPainter {
         dailyMinutes[dateStr(now.subtract(Duration(days: i)))] ?? 0,
     ];
 
-    final maxVal = values.fold(0.0, (a, b) => a > b ? a : b).clamp(1.0, double.infinity);
+    final maxVal = values
+        .fold(0.0, (a, b) => a > b ? a : b)
+        .clamp(1.0, double.infinity);
     final barWidth = size.width / days;
     final gap = barWidth * 0.3;
 

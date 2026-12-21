@@ -1,0 +1,20 @@
+{
+  "@@locale": "hu",
+  "prepDelay": "{seconds} mp szünet",
+  "addPrepDelay": "+ szünet",
+  "overtimeShort": "OT",
+  "minutesSuffix": "perc",
+  "discard": "elvetés",
+  "save": "mentés",
+  "clear": "visszaállítás",
+  "statsEmptyTitle": "még nincs alkalom",
+  "statsEmptyHint": "kezdődhet az első meditációd",
+  "statsDaysMeditated": "{count, plural, =1{meditációs nap} other{meditációs nap}}",
+  "statsMinutes": "{count, plural, =1{perc} other{perc}}",
+  "statsLast30Days": "az elmúlt 30 nap",
+  "notificationPreparing": "Felkészülés…",
+  "notificationRemaining": "{time} van hátra",
+  "notificationPreparingRemaining": "Felkészülés · {time} van hátra",
+  "notificationComplete": "Az alkalom véget ért",
+  "notificationPaused": "Szüneteltetve"
+}

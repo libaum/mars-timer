@@ -1,0 +1,20 @@
+{
+  "@@locale": "pl",
+  "prepDelay": "{seconds} s opóźnienia",
+  "addPrepDelay": "+ opóźnienie",
+  "overtimeShort": "OT",
+  "minutesSuffix": "min",
+  "discard": "odrzuć",
+  "save": "zapisz",
+  "clear": "wyzeruj",
+  "statsEmptyTitle": "brak sesji",
+  "statsEmptyHint": "czas na pierwszą medytację",
+  "statsDaysMeditated": "{count, plural, =1{dzień medytacji} few{dni medytacji} many{dni medytacji} other{dni medytacji}}",
+  "statsMinutes": "{count, plural, =1{minuta} few{minuty} many{minut} other{minuty}}",
+  "statsLast30Days": "ostatnie 30 dni",
+  "notificationPreparing": "Przygotowanie…",
+  "notificationRemaining": "Pozostało {time}",
+  "notificationPreparingRemaining": "Przygotowanie · pozostało {time}",
+  "notificationComplete": "Sesja zakończona",
+  "notificationPaused": "Wstrzymano"
+}

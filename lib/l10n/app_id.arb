@@ -1,0 +1,20 @@
+{
+  "@@locale": "id",
+  "prepDelay": "jeda {seconds} dtk",
+  "addPrepDelay": "+ jeda",
+  "overtimeShort": "OT",
+  "minutesSuffix": "mnt",
+  "discard": "buang",
+  "save": "simpan",
+  "clear": "setel ulang",
+  "statsEmptyTitle": "belum ada sesi",
+  "statsEmptyHint": "mulai sesi meditasi pertama",
+  "statsDaysMeditated": "{count, plural, =1{hari meditasi} other{hari meditasi}}",
+  "statsMinutes": "{count, plural, =1{menit} other{menit}}",
+  "statsLast30Days": "30 hari terakhir",
+  "notificationPreparing": "Menyiapkan…",
+  "notificationRemaining": "Sisa {time}",
+  "notificationPreparingRemaining": "Menyiapkan · sisa {time}",
+  "notificationComplete": "Sesi selesai",
+  "notificationPaused": "Dijeda"
+}

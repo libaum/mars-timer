@@ -1,0 +1,20 @@
+{
+  "@@locale": "cs",
+  "prepDelay": "odklad o {seconds} s",
+  "addPrepDelay": "+ odklad",
+  "overtimeShort": "OT",
+  "minutesSuffix": "min",
+  "discard": "zahodit",
+  "save": "uložit",
+  "clear": "vynulovat",
+  "statsEmptyTitle": "zatím žádná sezení",
+  "statsEmptyHint": "čas na první meditaci",
+  "statsDaysMeditated": "{count, plural, =1{den meditace} few{dny meditace} other{dní meditace}}",
+  "statsMinutes": "{count, plural, =1{minuta} few{minuty} other{minut}}",
+  "statsLast30Days": "posledních 30 dní",
+  "notificationPreparing": "Příprava…",
+  "notificationRemaining": "Zbývá {time}",
+  "notificationPreparingRemaining": "Příprava · zbývá {time}",
+  "notificationComplete": "Sezení dokončeno",
+  "notificationPaused": "Pozastaveno"
+}
