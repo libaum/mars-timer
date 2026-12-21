@@ -11,10 +11,23 @@ void main() {
   final dir = Directory('lib/l10n');
   final en = _readArb(File('${dir.path}/app_en.arb'));
   final keys = en.keys.where((k) => !k.startsWith('@')).toList();
-  final placeholder = RegExp(r'\{(\w+)\}');
-
-  Set<String> placeholdersOf(String s) =>
-      placeholder.allMatches(s).map((m) => m.group(1)!).toSet();
+  /// Top-level `{names}` only: the bodies of ICU plurals are skipped.
+  Set<String> placeholdersOf(String s) {
+    final names = <String>{};
+    var depth = 0;
+    for (var i = 0; i < s.length; i++) {
+      if (s[i] == '{') {
+        if (depth == 0) {
+          final m = RegExp(r'\{(\w+)').matchAsPrefix(s, i);
+          if (m != null) names.add(m.group(1)!);
+        }
+        depth++;
+      } else if (s[i] == '}') {
+        depth--;
+      }
+    }
+    return names;
+  }
 
   final translations = dir
       .listSync()
