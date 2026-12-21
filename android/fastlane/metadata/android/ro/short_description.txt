@@ -1,0 +1,1 @@
+Un timer simplu pentru meditație, care nu vă distrage.

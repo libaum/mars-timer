@@ -1,0 +1,11 @@
+Minimalistinen meditaatioajastin, joka jää harjoituksen taustalle. Ei ohjattuja ääniä, pelillistämistä eikä valikoita. Vain kellon ääni alussa ja lopussa.
+
+- Valitse valmis kesto, muokkaa pikavalintoja tai säädä aikaa minuutin tarkkuudella
+- Valinnainen viive ennen aloitusääntä, jotta ehdit asettua istumaan
+- Jatka istumista merkkiäänen jälkeen: lisäaika lasketaan silti mukaan
+- Meditoidut minuutit ja päivät, ei putkia. Pelkkä hiljainen kirjanpito, ei mitään ylläpidettävää.
+- Ei tilausta, käyttäjätiliä eikä seurantaa. Mikään ei lähde puhelimestasi.
+
+Meditoin vuosia sovelluksilla, joihin tuli jokaisessa päivityksessä lisää kaikenlaista. Halusin vain ajastimen, en putkea, josta pitäisi pitää kiinni, enkä mitään ylimääräistä, johon voisi eksyä. Meditaatio tapahtuu tässä harjoituksessa, ei edellisen ansiosta eikä seuraavaa varten.
+
+Mars — Minimalist And Really Simple. Pieniä ja rauhallisia työkaluja tulee lisää yhden ajatuksen pohjalta: ratkaise yksi ongelma hyvin äläkä kilpaile huomiostasi. Ei mainoksia, seurantaa eikä mitään, jonka tarkoitus olisi koukuttaa. Yhden ihmisen tekemä, koska uskon tähän: työkalut ovat sinua varten, eivät sinua vastaan.

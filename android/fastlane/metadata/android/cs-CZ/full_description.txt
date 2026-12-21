@@ -1,0 +1,11 @@
+Minimalistický časovač na meditaci, který vás při sezení nebude rušit. Bez hlasového doprovodu, herních prvků a menu. Jen zazvonění na začátku a na konci.
+
+- Přednastavené délky sezení, které si můžete upravit, nebo nastavit čas po minutách
+- Volitelné zpoždění před zazvoněním, abyste se stihli v klidu usadit
+- Po zazvonění můžete dál sedět: čas navíc se započítá do celkového času
+- Přehled odmeditovaných minut a dnů, bez sérií. Jen nenápadný záznam, ne další věc, kterou musíte hlídat.
+- Bez předplatného, účtu a sledování. Nic neopustí váš telefon.
+
+Medituju už roky a používal jsem aplikace, které byly s každou aktualizací přeplácanější. Chtěl jsem jen časovač, žádné série, které bych musel udržovat, ani nic, v čem bych se ztratil. Meditace se odehrává při tomhle sezení, ne díky tomu minulému ani kvůli tomu příštímu.
+
+Mars — Minimalist And Really Simple. Postupně přibývající řada malých, klidných nástrojů, které spojuje jedna myšlenka: dobře vyřešit jeden problém a nikdy nebojovat o vaši pozornost. Bez reklam, sledování a čehokoli, co by vás mělo nutit zůstávat. Stojí za nimi jeden člověk a přesvědčení, že nástroje mají sloužit vám, ne pracovat proti vám.

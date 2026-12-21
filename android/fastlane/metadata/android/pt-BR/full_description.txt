@@ -1,0 +1,11 @@
+Um timer minimalista para meditar, feito para ficar em segundo plano sem tirar o foco da sua prática. Sem áudio guiado, gamificação nem menus. Só um toque para começar e outro para terminar.
+
+- Tempos de meditação predefinidos, que você pode personalizar ou ajustar minuto a minuto
+- Um intervalo antes do toque, se você quiser se acomodar primeiro
+- Se continuar sentado depois do toque, o tempo extra também entra na conta
+- Minutos e dias de meditação, sem sequência para manter. Só um registro discreto, sem cobrança.
+- Sem assinatura, conta ou rastreamento. Nada sai do seu celular.
+
+Meditei por anos com apps que ficavam cada vez mais cheios de recursos a cada atualização. Eu só queria um timer, sem sequência de dias para manter e sem nada para me distrair. A meditação acontece nesta sessão, não por causa da anterior nem em função da próxima.
+
+Mars — Minimalist And Really Simple. Uma família de ferramentas pequenas e tranquilas que cresce com base numa ideia: resolver bem um problema, sem disputar sua atenção. Sem anúncios, sem rastreamento, sem nada feito para prender você. Feito por uma pessoa, por acreditar em ferramentas que trabalham para você, não contra você.

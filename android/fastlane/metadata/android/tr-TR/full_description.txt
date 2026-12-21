@@ -1,0 +1,11 @@
+Meditasyon sırasında geri planda kalan sade bir zamanlayıcı. Rehberli ses yok, oyunlaştırma yok, menü yok. Başlangıçta ve bitişte birer çan sesi.
+
+- Hazır süreleri seçebilir, kendine göre düzenleyebilir ya da süreyi dakika dakika ayarlayabilirsin
+- Oturup yerleşmen için ilk çandan önce isteğe bağlı bekleme süresi
+- Çan çaldıktan sonra da oturmaya devam et: geçen süre toplamına eklenir
+- Meditasyon dakikaları ve günleri; seri yok. Yalnızca sessiz bir kayıt, sürdürmen gereken bir hedef değil.
+- Abonelik yok, hesap yok, takip yok. Telefonundan hiçbir şey çıkmaz.
+
+Yıllarca, her güncellemeyle daha da kalabalıklaşan uygulamalarla meditasyon yaptım. Ben yalnızca bir zamanlayıcı istiyordum; sürdürmem gereken bir seri ya da içinde kaybolacağım bir şey olmasın. Meditasyon, yaptığın oturumun kendisidir; önceki oturum sayesinde olmaz, bir sonraki için de yapılmaz.
+
+Mars — Minimalist And Really Simple. Tek bir fikri temel alan, giderek büyüyen küçük ve sade araçlar ailesi: bir sorunu iyi çözmek ve dikkatini çekmek için yarışmamak. Reklam yok, takip yok, seni uygulamada tutmaya çalışan hiçbir şey yok. Tek kişinin, inandığı için geliştirdiği araçlar — sana karşı değil, senin için çalışır.

@@ -1,0 +1,11 @@
+Un minuteur minimaliste pour méditer, pensé pour rester en retrait. Pas de voix guidées, pas de mécaniques de jeu, pas de menus. Juste un gong au début et un autre à la fin.
+
+- Des durées prédéfinies, personnalisables, ou réglables minute par minute
+- Un délai facultatif avant le gong, pour avoir le temps de vous installer
+- Vous pouvez rester assis après le gong : le temps supplémentaire est comptabilisé
+- Un décompte des minutes et des jours de méditation, sans série à entretenir. Un historique discret, sans pression.
+- Pas d’abonnement, pas de compte, pas de suivi. Rien ne quitte votre téléphone.
+
+J’ai médité pendant des années avec des applications qui s’alourdissaient à chaque mise à jour. Je voulais simplement un minuteur, sans série à entretenir ni menus où me perdre. La méditation se vit pendant la séance, pas grâce à la précédente ni en vue de la suivante.
+
+Mars — Minimalist And Really Simple. Une famille grandissante de petits outils sobres, fondés sur une idée : résoudre un problème et le faire bien, sans jamais chercher à capter votre attention. Pas de publicité, pas de suivi, rien conçu pour vous rendre accro. Créés par une seule personne, par conviction — des outils conçus pour vous servir, pas pour vous retenir.

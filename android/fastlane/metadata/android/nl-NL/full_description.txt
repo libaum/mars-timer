@@ -1,0 +1,11 @@
+Een minimalistische meditatietimer die tijdens het mediteren naar de achtergrond verdwijnt. Geen gesproken begeleiding, geen spelelementen, geen menu’s. Alleen een gong om te beginnen en een om af te sluiten.
+
+- Snelkeuzes voor de duur: pas ze aan je meditatie aan of stel de duur per minuut in
+- Een optionele vertraging voor de gong, zodat je even de tijd hebt om goed te gaan zitten
+- Blijf na de gong zitten: de extra tijd telt mee voor je totale meditatietijd
+- Je ziet hoeveel minuten en dagen je hebt gemediteerd. Geen reeksen om vol te houden, gewoon een rustig overzicht
+- Geen abonnement, account of tracking. Niets verlaat je telefoon.
+
+Ik heb jarenlang gemediteerd met apps die bij elke update meer toevoegden. Ik wilde gewoon een timer, zonder reeks om bij te houden en zonder dingen waarin ik kon verdwalen. Meditatie gebeurt tijdens deze sessie, niet dankzij de vorige of met het oog op de volgende.
+
+Mars — Minimalist And Really Simple. Een groeiende reeks kleine, rustige tools rond één idee: één probleem goed oplossen en nooit om je aandacht strijden. Geen advertenties, geen tracking en niets dat je aan de app probeert te binden. Gemaakt door één persoon vanuit de overtuiging dat tools voor je moeten werken, niet tegen je.

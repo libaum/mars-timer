@@ -1,0 +1,11 @@
+Minimalistyczny minutnik do medytacji, który nie przeszkadza w praktyce. Bez nagrań z prowadzeniem, grywalizacji ani menu. Tylko gong na początek i drugi na koniec.
+
+- Gotowe czasy do wyboru, które możesz edytować, albo własny czas ustawiany co do minuty
+- Opcjonalne opóźnienie gongu, żeby spokojnie usiąść przed rozpoczęciem
+- Siedź dalej po gongu — dodatkowy czas też wlicza się do sumy
+- Minuty i dni medytacji, bez serii do podtrzymywania. Po prostu zapis, bez presji.
+- Bez subskrypcji, konta ani śledzenia. Żadne dane nie opuszczają telefonu.
+
+Przez lata medytowałem z aplikacjami, które z każdą aktualizacją stawały się coraz bardziej przeładowane. Chciałem po prostu minutnika — bez serii do podtrzymywania i funkcji, w których można się pogubić. Medytacja dzieje się w tej chwili, nie dzięki poprzedniej sesji ani z myślą o następnej.
+
+Mars — Minimalist And Really Simple. Coraz większa rodzina małych, spokojnych narzędzi opartych na jednej zasadzie: dobrze rozwiązać jeden problem i nie odciągać twojej uwagi. Bez reklam, śledzenia ani niczego, co ma cię wciągnąć. Tworzę je sam, bo wierzę w tę ideę — to narzędzia, które mają działać dla ciebie, a nie przeciwko tobie.

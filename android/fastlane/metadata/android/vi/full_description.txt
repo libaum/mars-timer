@@ -1,0 +1,11 @@
+Ứng dụng hẹn giờ thiền tối giản, để bạn tập trung vào buổi thiền. Không hướng dẫn bằng giọng nói, không trò chơi hóa, không menu. Chỉ có một tiếng chuông lúc bắt đầu và một tiếng chuông lúc kết thúc.
+
+- Chọn nhanh các mốc thời gian, tự chỉnh theo nhu cầu hoặc điều chỉnh từng phút
+- Khoảng chờ tùy chọn trước tiếng chuông, để bạn có thời gian ổn định chỗ ngồi
+- Ngồi tiếp sau tiếng chuông: thời gian ngồi thêm vẫn được tính vào tổng thời gian
+- Theo dõi số phút và số ngày thiền, không có chuỗi ngày liên tiếp. Chỉ là ghi chép nhẹ nhàng, không phải thứ cần cố duy trì.
+- Không gói đăng ký, không cần tài khoản, không theo dõi. Dữ liệu không rời khỏi điện thoại.
+
+Tôi đã thiền nhiều năm bằng những ứng dụng càng cập nhật càng rườm rà. Tôi chỉ cần một chiếc hẹn giờ, không phải giữ chuỗi ngày, không có gì khiến mình sa đà. Thiền diễn ra ngay trong buổi ngồi này, không phải nhờ buổi trước hay để chuẩn bị cho buổi sau.
+
+Mars — Minimalist And Really Simple. Một bộ công cụ nhỏ, yên tĩnh đang dần được mở rộng từ một ý tưởng: giải quyết thật tốt một vấn đề mà không tranh giành sự chú ý của bạn. Không quảng cáo, không theo dõi, không có gì được thiết kế để khiến bạn khó rời mắt. Tôi tự làm, vì tin rằng công cụ nên phục vụ bạn, chứ không lợi dụng bạn.

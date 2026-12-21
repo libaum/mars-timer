@@ -1,0 +1,11 @@
+Un temporizador minimalista para meditar, hecho para pasar desapercibido mientras practicas. Sin instrucciones de voz, sin gamificación ni menús. Solo una campana al empezar y otra al terminar.
+
+- Duraciones predefinidas que puedes personalizar o ajustar minuto a minuto
+- Un retraso opcional antes de la campana, para que tengas tiempo de prepararte
+- Si sigues meditando después de la campana, ese tiempo también cuenta para el total
+- Minutos y días de meditación, sin rachas. Solo un registro discreto, sin presión por mantenerlas
+- Sin suscripción, cuenta ni seguimiento. Todo se queda en tu teléfono.
+
+Durante años usé apps para meditar que se llenaban de cosas con cada actualización. Solo quería un temporizador, sin rachas que mantener ni cosas en las que perderme. La meditación ocurre en esta sesión, no por la anterior ni pensando en la siguiente.
+
+Mars — Minimalist And Really Simple. Una familia cada vez mayor de herramientas sencillas y discretas, con una idea en común: resolver bien un problema sin competir nunca por tu atención. Sin anuncios, sin seguimiento, nada diseñado para engancharte. Hechas por una sola persona, con la convicción de crear herramientas que estén a tu servicio, no en tu contra.
