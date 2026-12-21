@@ -1,0 +1,20 @@
+{
+  "@@locale": "tr",
+  "prepDelay": "{seconds} sn bekleme",
+  "addPrepDelay": "+ bekleme",
+  "overtimeShort": "ek",
+  "minutesSuffix": "dk",
+  "discard": "vazgeç",
+  "save": "kaydet",
+  "clear": "sıfırla",
+  "statsEmptyTitle": "henüz oturum yok",
+  "statsEmptyHint": "ilk meditasyonuna başlayabilirsin",
+  "statsDaysMeditated": "{count, plural, =1{meditasyon günü} other{meditasyon günü}}",
+  "statsMinutes": "{count, plural, =1{dakika} other{dakika}}",
+  "statsLast30Days": "son 30 gün",
+  "notificationPreparing": "Hazırlanıyor…",
+  "notificationRemaining": "{time} kaldı",
+  "notificationPreparingRemaining": "Hazırlanıyor · {time} kaldı",
+  "notificationComplete": "Oturum tamamlandı",
+  "notificationPaused": "Duraklatıldı"
+}

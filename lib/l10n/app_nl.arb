@@ -1,0 +1,20 @@
+{
+  "@@locale": "nl",
+  "prepDelay": "{seconds} s vertraging",
+  "addPrepDelay": "+ vertraging",
+  "overtimeShort": "OT",
+  "minutesSuffix": "min",
+  "discard": "niet opslaan",
+  "save": "opslaan",
+  "clear": "resetten",
+  "statsEmptyTitle": "nog geen sessies",
+  "statsEmptyHint": "tijd voor je eerste meditatie",
+  "statsDaysMeditated": "{count, plural, =1{dag gemediteerd} other{dagen gemediteerd}}",
+  "statsMinutes": "{count, plural, =1{minuut} other{minuten}}",
+  "statsLast30Days": "afgelopen 30 dagen",
+  "notificationPreparing": "Voorbereiden…",
+  "notificationRemaining": "Nog {time}",
+  "notificationPreparingRemaining": "Voorbereiden · nog {time}",
+  "notificationComplete": "Sessie afgerond",
+  "notificationPaused": "Gepauzeerd"
+}

@@ -1,0 +1,20 @@
+{
+  "@@locale": "ro",
+  "prepDelay": "întârziere {seconds} s",
+  "addPrepDelay": "+ întârziere",
+  "overtimeShort": "OT",
+  "minutesSuffix": "min",
+  "discard": "renunțați",
+  "save": "salvați",
+  "clear": "resetați",
+  "statsEmptyTitle": "nicio sesiune încă",
+  "statsEmptyHint": "puteți începe prima meditație",
+  "statsDaysMeditated": "{count, plural, one{zi cu meditație} few{zile cu meditație} other{zile cu meditație}}",
+  "statsMinutes": "{count, plural, one{minut} few{minute} other{minute}}",
+  "statsLast30Days": "ultimele 30 de zile",
+  "notificationPreparing": "Pregătire…",
+  "notificationRemaining": "Timp rămas: {time}",
+  "notificationPreparingRemaining": "Pregătire · timp rămas: {time}",
+  "notificationComplete": "Sesiune încheiată",
+  "notificationPaused": "În pauză"
+}

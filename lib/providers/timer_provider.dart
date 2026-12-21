@@ -9,13 +9,7 @@ import '../services/audio_service.dart';
 import '../services/foreground_service.dart';
 import '../l10n/l10n.dart';
 
-enum TimerState {
-  idle,
-  prep,
-  running,
-  paused,
-  finished,
-}
+enum TimerState { idle, prep, running, paused, finished }
 
 class TimerProvider extends ChangeNotifier {
   final DatabaseService _databaseService;
@@ -53,9 +47,9 @@ class TimerProvider extends ChangeNotifier {
     required DatabaseService databaseService,
     required PreferencesService preferencesService,
     required AudioService audioService,
-  })  : _databaseService = databaseService,
-        _preferencesService = preferencesService,
-        _audioService = audioService {
+  }) : _databaseService = databaseService,
+       _preferencesService = preferencesService,
+       _audioService = audioService {
     // Read prefs synchronously so the first frame already shows the saved
     // values — otherwise the UI would briefly flash the field defaults.
     final lastDuration = preferencesService.getLastDuration();
@@ -83,10 +77,12 @@ class TimerProvider extends ChangeNotifier {
 
   bool get isIdle => _timerState == TimerState.idle;
   bool get isFinished => _timerState == TimerState.finished;
-  bool get isRunning => _timerState == TimerState.running || _timerState == TimerState.prep;
+  bool get isRunning =>
+      _timerState == TimerState.running || _timerState == TimerState.prep;
   bool get isPaused => _timerState == TimerState.paused;
   bool get isWarmup => _timerState == TimerState.prep;
-  int get totalMeditationMs => _isTestDuration ? 5000 : _meditationTime * 60 * 1000;
+  int get totalMeditationMs =>
+      _isTestDuration ? 5000 : _meditationTime * 60 * 1000;
 
   Future<void> _initialize() async {
     try {
@@ -117,7 +113,9 @@ class TimerProvider extends ChangeNotifier {
 
     _wasPausedDuringPrep = false;
     _lastNotificationSec = -1;
-    final totalMeditationMs = _isTestDuration ? 5000 : _meditationTime * 60 * 1000;
+    final totalMeditationMs = _isTestDuration
+        ? 5000
+        : _meditationTime * 60 * 1000;
 
     if (_prepTime > 0) {
       _timerState = TimerState.prep;
@@ -174,9 +172,11 @@ class TimerProvider extends ChangeNotifier {
     final m = sec ~/ 60;
     final s = (sec % 60).toString().padLeft(2, '0');
     final time = '$m:$s';
-    ForegroundService.update(_timerState == TimerState.prep
-        ? currentL10n.notificationPreparingRemaining(time)
-        : currentL10n.notificationRemaining(time));
+    ForegroundService.update(
+      _timerState == TimerState.prep
+          ? currentL10n.notificationPreparingRemaining(time)
+          : currentL10n.notificationRemaining(time),
+    );
   }
 
   // All state changes happen synchronously before any async work,
@@ -387,10 +387,12 @@ class TimerProvider extends ChangeNotifier {
         final minutes = 5 + rand.nextInt(26);
         final hour = 7 + rand.nextInt(14);
         final date = DateTime(day.year, day.month, day.day, hour);
-        await _databaseService.insertSession(MeditationSession(
-          date: date.millisecondsSinceEpoch,
-          duration: minutes * 60,
-        ));
+        await _databaseService.insertSession(
+          MeditationSession(
+            date: date.millisecondsSinceEpoch,
+            duration: minutes * 60,
+          ),
+        );
       }
     }
     await _loadStatistics();

@@ -32,7 +32,9 @@ class StatisticsScreen extends StatelessWidget {
                         onTap: provider.seedTestData,
                         child: Padding(
                           padding: const EdgeInsets.symmetric(
-                              horizontal: 16, vertical: 8),
+                            horizontal: 16,
+                            vertical: 8,
+                          ),
                           child: Text(
                             'seed',
                             style: AppTheme.outfitLight.copyWith(
@@ -47,7 +49,9 @@ class StatisticsScreen extends StatelessWidget {
                         onTap: provider.clearAllSessions,
                         child: Padding(
                           padding: const EdgeInsets.symmetric(
-                              horizontal: 16, vertical: 8),
+                            horizontal: 16,
+                            vertical: 8,
+                          ),
                           child: Text(
                             'clear',
                             style: AppTheme.outfitLight.copyWith(
@@ -129,8 +133,14 @@ class StatisticsContent extends StatelessWidget {
               Row(
                 mainAxisAlignment: MainAxisAlignment.spaceEvenly,
                 children: [
-                  _StatCell(value: '$totalDays', label: context.l10n.statsDaysMeditated(totalDays)),
-                  _StatCell(value: '$totalMinutes', label: context.l10n.statsMinutes(totalMinutes)),
+                  _StatCell(
+                    value: '$totalDays',
+                    label: context.l10n.statsDaysMeditated(totalDays),
+                  ),
+                  _StatCell(
+                    value: '$totalMinutes',
+                    label: context.l10n.statsMinutes(totalMinutes),
+                  ),
                 ],
               ),
 
@@ -220,7 +230,9 @@ class DailyBarChartPainter extends CustomPainter {
         dailyMinutes[dateStr(now.subtract(Duration(days: i)))] ?? 0,
     ];
 
-    final maxVal = values.fold(0.0, (a, b) => a > b ? a : b).clamp(1.0, double.infinity);
+    final maxVal = values
+        .fold(0.0, (a, b) => a > b ? a : b)
+        .clamp(1.0, double.infinity);
     final barWidth = size.width / days;
     final gap = barWidth * 0.3;
 

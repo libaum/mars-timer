@@ -4,18 +4,10 @@ class MeditationSession {
   final int date; // Timestamp in milliseconds
   final int duration; // Duration in seconds
 
-  MeditationSession({
-    this.id,
-    required this.date,
-    required this.duration,
-  });
+  MeditationSession({this.id, required this.date, required this.duration});
 
   Map<String, dynamic> toMap() {
-    return {
-      'id': id,
-      'date': date,
-      'duration': duration,
-    };
+    return {'id': id, 'date': date, 'duration': duration};
   }
 
   factory MeditationSession.fromMap(Map<String, dynamic> map) {
@@ -31,4 +23,3 @@ class MeditationSession {
     return 'MeditationSession{id: $id, date: $date, duration: $duration}';
   }
 }
-

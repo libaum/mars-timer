@@ -7,6 +7,7 @@
 
     <application
         android:label="Mars Timer"
+        android:localeConfig="@xml/locales_config"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity

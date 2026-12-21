@@ -1,0 +1,20 @@
+{
+  "@@locale": "vi",
+  "prepDelay": "chờ {seconds} giây",
+  "addPrepDelay": "+ chờ",
+  "overtimeShort": "OT",
+  "minutesSuffix": "phút",
+  "discard": "không lưu",
+  "save": "lưu",
+  "clear": "đặt lại",
+  "statsEmptyTitle": "chưa có buổi thiền",
+  "statsEmptyHint": "bắt đầu buổi thiền đầu tiên",
+  "statsDaysMeditated": "{count, plural, =1{ngày thiền} other{ngày thiền}}",
+  "statsMinutes": "{count, plural, =1{phút} other{phút}}",
+  "statsLast30Days": "30 ngày qua",
+  "notificationPreparing": "Đang chuẩn bị…",
+  "notificationRemaining": "Còn {time}",
+  "notificationPreparingRemaining": "Đang chuẩn bị · còn {time}",
+  "notificationComplete": "Buổi thiền đã kết thúc",
+  "notificationPaused": "Tạm dừng"
+}

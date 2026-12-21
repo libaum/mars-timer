@@ -410,42 +410,14 @@ class TimerScreenContent extends StatelessWidget {
                     child: Row(
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: [
-                        GestureDetector(
-                          behavior: HitTestBehavior.opaque,
+                        _WordButton(
+                          label: context.l10n.discard,
                           onTap: provider.discardFinishedSession,
-                          child: Padding(
-                            padding: const EdgeInsets.symmetric(
-                              horizontal: 24,
-                              vertical: 24,
-                            ),
-                            child: Text(
-                              context.l10n.discard,
-                              style: AppTheme.outfitThin.copyWith(
-                                fontSize: 24,
-                                letterSpacing: 2,
-                                color: AppTheme.white,
-                              ),
-                            ),
-                          ),
                         ),
                         const SizedBox(width: 24),
-                        GestureDetector(
-                          behavior: HitTestBehavior.opaque,
+                        _WordButton(
+                          label: context.l10n.save,
                           onTap: provider.saveFinishedSession,
-                          child: Padding(
-                            padding: const EdgeInsets.symmetric(
-                              horizontal: 24,
-                              vertical: 24,
-                            ),
-                            child: Text(
-                              context.l10n.save,
-                              style: AppTheme.outfitThin.copyWith(
-                                fontSize: 24,
-                                letterSpacing: 2,
-                                color: AppTheme.white,
-                              ),
-                            ),
-                          ),
                         ),
                       ],
                     ),
@@ -471,43 +443,15 @@ class TimerScreenContent extends StatelessWidget {
                         return Row(
                           mainAxisAlignment: MainAxisAlignment.center,
                           children: [
-                            GestureDetector(
-                              behavior: HitTestBehavior.opaque,
+                            _WordButton(
+                              label: context.l10n.clear,
                               onTap: provider.stopTimer,
-                              child: Padding(
-                                padding: const EdgeInsets.symmetric(
-                                  horizontal: 24,
-                                  vertical: 24,
-                                ),
-                                child: Text(
-                                  context.l10n.clear,
-                                  style: AppTheme.outfitThin.copyWith(
-                                    fontSize: 24,
-                                    letterSpacing: 2,
-                                    color: AppTheme.white,
-                                  ),
-                                ),
-                              ),
                             ),
                             if (canSave) ...[
                               const SizedBox(width: 24),
-                              GestureDetector(
-                                behavior: HitTestBehavior.opaque,
+                              _WordButton(
+                                label: context.l10n.save,
                                 onTap: provider.savePartialSession,
-                                child: Padding(
-                                  padding: const EdgeInsets.symmetric(
-                                    horizontal: 24,
-                                    vertical: 24,
-                                  ),
-                                  child: Text(
-                                    context.l10n.save,
-                                    style: AppTheme.outfitThin.copyWith(
-                                      fontSize: 24,
-                                      letterSpacing: 2,
-                                      color: AppTheme.white,
-                                    ),
-                                  ),
-                                ),
                               ),
                             ],
                           ],
@@ -590,5 +534,39 @@ class TimerScreenContent extends StatelessWidget {
     final minutes = totalSeconds ~/ 60;
     final seconds = totalSeconds % 60;
     return '+${minutes.toString().padLeft(2, '0')}:${seconds.toString().padLeft(2, '0')}';
+  }
+}
+
+/// A lowercase word action (save, discard, clear). Shrinks rather than
+/// overflows when a translation is long, so both words always fit.
+class _WordButton extends StatelessWidget {
+  final String label;
+  final VoidCallback onTap;
+
+  const _WordButton({required this.label, required this.onTap});
+
+  @override
+  Widget build(BuildContext context) {
+    return Flexible(
+      child: GestureDetector(
+        behavior: HitTestBehavior.opaque,
+        onTap: onTap,
+        child: Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 24),
+          child: FittedBox(
+            fit: BoxFit.scaleDown,
+            child: Text(
+              label,
+              maxLines: 1,
+              style: AppTheme.outfitThin.copyWith(
+                fontSize: 24,
+                letterSpacing: 2,
+                color: AppTheme.white,
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
   }
 }

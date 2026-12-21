@@ -1,0 +1,20 @@
+{
+  "@@locale": "th",
+  "prepDelay": "หน่วง {seconds} วิ",
+  "addPrepDelay": "+ หน่วง",
+  "overtimeShort": "ต่อ",
+  "minutesSuffix": "นาที",
+  "discard": "ทิ้ง",
+  "save": "บันทึก",
+  "clear": "รีเซ็ต",
+  "statsEmptyTitle": "ยังไม่มีการนั่งสมาธิ",
+  "statsEmptyHint": "ลองนั่งสมาธิครั้งแรก",
+  "statsDaysMeditated": "{count, plural, other{วันที่นั่งสมาธิ}}",
+  "statsMinutes": "{count, plural, other{นาที}}",
+  "statsLast30Days": "30 วันที่ผ่านมา",
+  "notificationPreparing": "กำลังเตรียม…",
+  "notificationRemaining": "เหลือเวลา {time}",
+  "notificationPreparingRemaining": "กำลังเตรียม · เหลือเวลา {time}",
+  "notificationComplete": "นั่งสมาธิเสร็จแล้ว",
+  "notificationPaused": "หยุดชั่วคราว"
+}

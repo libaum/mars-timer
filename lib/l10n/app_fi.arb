@@ -1,0 +1,20 @@
+{
+  "@@locale": "fi",
+  "prepDelay": "{seconds} s alkuviive",
+  "addPrepDelay": "+ alkuviive",
+  "overtimeShort": "OT",
+  "minutesSuffix": "min",
+  "discard": "hylkää",
+  "save": "tallenna",
+  "clear": "nollaa",
+  "statsEmptyTitle": "ei vielä meditointikertoja",
+  "statsEmptyHint": "ensimmäinen meditointikerta alkaa tästä",
+  "statsDaysMeditated": "{count, plural, =1{meditoitu päivä} other{meditoitua päivää}}",
+  "statsMinutes": "{count, plural, =1{minuutti} other{minuuttia}}",
+  "statsLast30Days": "viimeiset 30 päivää",
+  "notificationPreparing": "Valmistellaan…",
+  "notificationRemaining": "{time} jäljellä",
+  "notificationPreparingRemaining": "Valmistellaan · {time} jäljellä",
+  "notificationComplete": "Meditointikerta päättynyt",
+  "notificationPaused": "Tauolla"
+}

@@ -48,19 +48,26 @@ class DatabaseService {
       'meditation_sessions',
       orderBy: 'date DESC',
     );
-    return List.generate(maps.length, (i) => MeditationSession.fromMap(maps[i]));
+    return List.generate(
+      maps.length,
+      (i) => MeditationSession.fromMap(maps[i]),
+    );
   }
 
   Future<int> getTotalMeditationTime() async {
     final db = await database;
-    final result = await db.rawQuery('SELECT SUM(duration) as total FROM meditation_sessions');
+    final result = await db.rawQuery(
+      'SELECT SUM(duration) as total FROM meditation_sessions',
+    );
     final total = result.first['total'];
     return total != null ? total as int : 0;
   }
 
   Future<int> getSessionsCount() async {
     final db = await database;
-    final result = await db.rawQuery('SELECT COUNT(*) as count FROM meditation_sessions');
+    final result = await db.rawQuery(
+      'SELECT COUNT(*) as count FROM meditation_sessions',
+    );
     return result.first['count'] as int;
   }
 
@@ -69,4 +76,3 @@ class DatabaseService {
     await db.delete('meditation_sessions');
   }
 }
-

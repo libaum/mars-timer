@@ -13,16 +13,16 @@ class AudioService {
 
   Future<void> initialize() async {
     if (_isInitialized) return;
-    await AudioPlayer.global.setAudioContext(AudioContext(
-      android: const AudioContextAndroid(
-        contentType: AndroidContentType.music,
-        usageType: AndroidUsageType.media,
-        audioFocus: AndroidAudioFocus.gain,
+    await AudioPlayer.global.setAudioContext(
+      AudioContext(
+        android: const AudioContextAndroid(
+          contentType: AndroidContentType.music,
+          usageType: AndroidUsageType.media,
+          audioFocus: AndroidAudioFocus.gain,
+        ),
+        iOS: AudioContextIOS(category: AVAudioSessionCategory.playback),
       ),
-      iOS: AudioContextIOS(
-        category: AVAudioSessionCategory.playback,
-      ),
-    ));
+    );
     await _player.setReleaseMode(ReleaseMode.stop);
     _isInitialized = true;
   }
@@ -43,9 +43,7 @@ class AudioService {
 
   void _startFadeOut({int durationSeconds = 18}) {
     const steps = 90;
-    final interval = Duration(
-      milliseconds: durationSeconds * 1000 ~/ steps,
-    );
+    final interval = Duration(milliseconds: durationSeconds * 1000 ~/ steps);
     var step = 0;
 
     _fadeTimer = Timer.periodic(interval, (timer) async {

@@ -1,0 +1,20 @@
+{
+  "@@locale": "el",
+  "prepDelay": "αναμονή {seconds} δ.",
+  "addPrepDelay": "+ αναμονή",
+  "overtimeShort": "επ.",
+  "minutesSuffix": "λεπ.",
+  "discard": "απόρριψη",
+  "save": "αποθήκευση",
+  "clear": "μηδενισμός",
+  "statsEmptyTitle": "καμία συνεδρία ακόμη",
+  "statsEmptyHint": "ώρα για τον πρώτο σου διαλογισμό",
+  "statsDaysMeditated": "{count, plural, =1{ημέρα διαλογισμού} other{ημέρες διαλογισμού}}",
+  "statsMinutes": "{count, plural, =1{λεπτό} other{λεπτά}}",
+  "statsLast30Days": "τελευταίες 30 μέρες",
+  "notificationPreparing": "Προετοιμασία…",
+  "notificationRemaining": "Απομένουν {time}",
+  "notificationPreparingRemaining": "Προετοιμασία · απομένουν {time}",
+  "notificationComplete": "Η συνεδρία ολοκληρώθηκε",
+  "notificationPaused": "Σε παύση"
+}
