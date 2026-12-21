@@ -93,3 +93,6 @@ apk_archive/
 
 # Local Claude Code settings
 .claude/
+
+# Localization work files (translation pipeline, never committed)
+/l10n_work/

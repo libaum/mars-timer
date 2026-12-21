@@ -1,6 +1,7 @@
 import 'dart:io';
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
 import 'package:flutter/material.dart';
+import 'package:mars_timer/l10n/l10n.dart';
 import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
 import 'providers/timer_provider.dart';
@@ -84,6 +85,14 @@ class MarsTimerApp extends StatelessWidget {
       child: MaterialApp(
         title: 'Mars Timer',
         theme: AppTheme.darkTheme,
+        localizationsDelegates: AppLocalizations.localizationsDelegates,
+        supportedLocales: AppLocalizations.supportedLocales,
+        localeResolutionCallback: resolveLocale,
+        builder: (context, child) {
+          /// The ongoing notification is written outside the widget tree.
+          currentL10n = AppLocalizations.of(context);
+          return child!;
+        },
         debugShowCheckedModeBanner: false,
         home: const TimerScreen(),
       ),

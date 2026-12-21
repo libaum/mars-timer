@@ -1,0 +1,55 @@
+{
+  "@@locale": "en",
+
+  "prepDelay": "{seconds}s delay",
+  "@prepDelay": {
+    "description": "Main screen, between '−' and '+' buttons: the pause in seconds before the starting bell rings, so the user can settle in. Lowercase, calm. Use the usual short form for seconds in your language. Max ~14 chars.",
+    "placeholders": {"seconds": {"type": "int", "example": "10"}}
+  },
+  "addPrepDelay": "+ delay",
+  "@addPrepDelay": {"description": "Main screen, lowercase text button: add a short pause before the starting bell. Keep the leading '+ '. Max ~14 chars."},
+  "overtimeShort": "OT",
+  "@overtimeShort": {"description": "Tiny round chip (2–3 letters) next to the duration buttons, shown after the bell: 'overtime', the time the user keeps sitting after the session ended. Use a 1–3 character abbreviation that people in your language would understand, or keep 'OT'."},
+  "minutesSuffix": "min",
+  "@minutesSuffix": {"description": "Unit after the number field where the user types a duration in minutes. The usual abbreviation for minutes, lowercase. Max ~4 chars."},
+  "discard": "discard",
+  "@discard": {"description": "Lowercase word button after a finished session: throw the session away, don't record it. Max ~12 chars."},
+  "save": "save",
+  "@save": {"description": "Lowercase word button: record the meditation session in the statistics. Max ~12 chars."},
+  "clear": "clear",
+  "@clear": {"description": "Lowercase word button while the timer is paused: stop and reset the timer without recording. Max ~12 chars."},
+
+  "statsEmptyTitle": "no sessions yet",
+  "@statsEmptyTitle": {"description": "Statistics screen before the first meditation. Lowercase, quiet. Max ~28 chars."},
+  "statsEmptyHint": "start your first meditation",
+  "@statsEmptyHint": {"description": "Small gray line under 'no sessions yet'. Lowercase, an invitation, not a command. Max ~36 chars."},
+  "statsDaysMeditated": "{count, plural, =1{day meditated} other{days meditated}}",
+  "@statsDaysMeditated": {
+    "description": "Statistics: small gray label under a big number = on how many different days the user meditated. Lowercase. Use the plural forms your language needs. Max ~18 chars.",
+    "placeholders": {"count": {"type": "int", "example": "12"}}
+  },
+  "statsMinutes": "{count, plural, =1{minute} other{minutes}}",
+  "@statsMinutes": {
+    "description": "Statistics: small gray label under a big number = total minutes meditated. Lowercase. Use the plural forms your language needs. Max ~18 chars.",
+    "placeholders": {"count": {"type": "int", "example": "340"}}
+  },
+  "statsLast30Days": "last 30 days",
+  "@statsLast30Days": {"description": "Tiny gray caption under the bar chart of the last 30 days. Lowercase. Max ~20 chars."},
+
+  "notificationPreparing": "Preparing…",
+  "@notificationPreparing": {"description": "Text of the ongoing Android notification while the pause before the starting bell runs. Max ~30 chars."},
+  "notificationRemaining": "{time} remaining",
+  "@notificationRemaining": {
+    "description": "Ongoing Android notification during the meditation: time left, {time} is like 12:30 (minutes:seconds). Max ~30 chars.",
+    "placeholders": {"time": {"type": "String", "example": "12:30"}}
+  },
+  "notificationPreparingRemaining": "Preparing · {time} remaining",
+  "@notificationPreparingRemaining": {
+    "description": "Ongoing Android notification during the pause before the starting bell, with the time left. Keep the middle dot ' · '. Max ~40 chars.",
+    "placeholders": {"time": {"type": "String", "example": "0:08"}}
+  },
+  "notificationComplete": "Session complete",
+  "@notificationComplete": {"description": "Ongoing Android notification after the end bell. Calm, no exclamation mark. Max ~30 chars."},
+  "notificationPaused": "Paused",
+  "@notificationPaused": {"description": "Ongoing Android notification while the timer is paused. Max ~30 chars."}
+}

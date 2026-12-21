@@ -1,5 +1,6 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
+import 'package:mars_timer/l10n/l10n.dart';
 import 'package:provider/provider.dart';
 import '../providers/timer_provider.dart';
 import '../theme/app_theme.dart';
@@ -122,7 +123,9 @@ class TimerScreenContent extends StatelessWidget {
                             style: AppTheme.outfitThin.copyWith(
                               fontSize: 50,
                               color: AppTheme.white.withValues(
-                                alpha: provider.timerState == TimerState.idle ? 0.5 : 0,
+                                alpha: provider.timerState == TimerState.idle
+                                    ? 0.5
+                                    : 0,
                               ),
                             ),
                           ),
@@ -134,7 +137,12 @@ class TimerScreenContent extends StatelessWidget {
                         padding: const EdgeInsets.symmetric(horizontal: 8),
                         child: Text(
                           provider.isFinished
-                              ? _formatDuration(provider.totalMeditationMs + (provider.overtimeAccepted ? provider.overtimeMs : 0))
+                              ? _formatDuration(
+                                  provider.totalMeditationMs +
+                                      (provider.overtimeAccepted
+                                          ? provider.overtimeMs
+                                          : 0),
+                                )
                               : _formatTime(provider.remainingTime),
                           style: provider.isWarmup
                               ? AppTheme.outfitThin.copyWith(
@@ -145,20 +153,20 @@ class TimerScreenContent extends StatelessWidget {
                                   ],
                                 )
                               : provider.isPaused
-                                  ? AppTheme.outfitThin.copyWith(
-                                      fontSize: 72,
-                                      color: AppTheme.gray,
-                                      fontFeatures: const [
-                                        FontFeature.tabularFigures(),
-                                      ],
-                                    )
-                                  : AppTheme.outfitThin.copyWith(
-                                      fontSize: 72,
-                                      color: AppTheme.white,
-                                      fontFeatures: const [
-                                        FontFeature.tabularFigures(),
-                                      ],
-                                    ),
+                              ? AppTheme.outfitThin.copyWith(
+                                  fontSize: 72,
+                                  color: AppTheme.gray,
+                                  fontFeatures: const [
+                                    FontFeature.tabularFigures(),
+                                  ],
+                                )
+                              : AppTheme.outfitThin.copyWith(
+                                  fontSize: 72,
+                                  color: AppTheme.white,
+                                  fontFeatures: const [
+                                    FontFeature.tabularFigures(),
+                                  ],
+                                ),
                         ),
                       ),
 
@@ -174,7 +182,9 @@ class TimerScreenContent extends StatelessWidget {
                             style: AppTheme.outfitThin.copyWith(
                               fontSize: 50,
                               color: AppTheme.white.withValues(
-                                alpha: provider.timerState == TimerState.idle ? 0.5 : 0,
+                                alpha: provider.timerState == TimerState.idle
+                                    ? 0.5
+                                    : 0,
                               ),
                             ),
                           ),
@@ -230,7 +240,7 @@ class TimerScreenContent extends StatelessWidget {
                               ),
                               alignment: Alignment.center,
                               child: Text(
-                                'OT',
+                                context.l10n.overtimeShort,
                                 style: AppTheme.outfitLight.copyWith(
                                   fontSize: 16,
                                   fontFeatures: const [
@@ -241,13 +251,16 @@ class TimerScreenContent extends StatelessWidget {
                               ),
                             ),
                           ),
-                        ...provider.quickSelectSlots.asMap().entries.map((entry) {
+                        ...provider.quickSelectSlots.asMap().entries.map((
+                          entry,
+                        ) {
                           final index = entry.key;
                           final time = entry.value;
                           final isSelected = provider.meditationTime == time;
                           return GestureDetector(
                             onTap: () => provider.setMeditationTime(time),
-                            onLongPress: () => _editSlot(context, provider, index),
+                            onLongPress: () =>
+                                _editSlot(context, provider, index),
                             child: Container(
                               width: 56,
                               height: 56,
@@ -307,12 +320,21 @@ class TimerScreenContent extends StatelessWidget {
                               ),
                               SizedBox(
                                 width: 160,
-                                child: Text(
-                                  '${provider.prepTime}s delay',
-                                  textAlign: TextAlign.center,
-                                  style: AppTheme.outfitThickerThin.copyWith(
-                                    fontSize: 22,
-                                    color: AppTheme.white.withValues(alpha: 0.6),
+
+                                /// Translations of "10s delay" vary in length:
+                                /// shrink to the box rather than wrap.
+                                child: FittedBox(
+                                  fit: BoxFit.scaleDown,
+                                  child: Text(
+                                    context.l10n.prepDelay(provider.prepTime),
+                                    maxLines: 1,
+                                    textAlign: TextAlign.center,
+                                    style: AppTheme.outfitThickerThin.copyWith(
+                                      fontSize: 22,
+                                      color: AppTheme.white.withValues(
+                                        alpha: 0.6,
+                                      ),
+                                    ),
                                   ),
                                 ),
                               ),
@@ -341,7 +363,7 @@ class TimerScreenContent extends StatelessWidget {
                             child: Padding(
                               padding: const EdgeInsets.all(12),
                               child: Text(
-                                '+ delay',
+                                context.l10n.addPrepDelay,
                                 style: AppTheme.outfitThickerThin.copyWith(
                                   fontSize: 22,
                                   color: AppTheme.gray.withValues(alpha: 0.6),
@@ -392,9 +414,12 @@ class TimerScreenContent extends StatelessWidget {
                           behavior: HitTestBehavior.opaque,
                           onTap: provider.discardFinishedSession,
                           child: Padding(
-                            padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 24),
+                            padding: const EdgeInsets.symmetric(
+                              horizontal: 24,
+                              vertical: 24,
+                            ),
                             child: Text(
-                              'discard',
+                              context.l10n.discard,
                               style: AppTheme.outfitThin.copyWith(
                                 fontSize: 24,
                                 letterSpacing: 2,
@@ -408,9 +433,12 @@ class TimerScreenContent extends StatelessWidget {
                           behavior: HitTestBehavior.opaque,
                           onTap: provider.saveFinishedSession,
                           child: Padding(
-                            padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 24),
+                            padding: const EdgeInsets.symmetric(
+                              horizontal: 24,
+                              vertical: 24,
+                            ),
                             child: Text(
-                              'save',
+                              context.l10n.save,
                               style: AppTheme.outfitThin.copyWith(
                                 fontSize: 24,
                                 letterSpacing: 2,
@@ -433,7 +461,8 @@ class TimerScreenContent extends StatelessWidget {
                       builder: (context) {
                         final elapsedMeditationTime =
                             !provider.wasPausedDuringPrep
-                            ? provider.totalMeditationMs - provider.remainingTime
+                            ? provider.totalMeditationMs -
+                                  provider.remainingTime
                             : 0;
                         final canSave =
                             !provider.wasPausedDuringPrep &&
@@ -446,9 +475,12 @@ class TimerScreenContent extends StatelessWidget {
                               behavior: HitTestBehavior.opaque,
                               onTap: provider.stopTimer,
                               child: Padding(
-                                padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 24),
+                                padding: const EdgeInsets.symmetric(
+                                  horizontal: 24,
+                                  vertical: 24,
+                                ),
                                 child: Text(
-                                  'clear',
+                                  context.l10n.clear,
                                   style: AppTheme.outfitThin.copyWith(
                                     fontSize: 24,
                                     letterSpacing: 2,
@@ -463,9 +495,12 @@ class TimerScreenContent extends StatelessWidget {
                                 behavior: HitTestBehavior.opaque,
                                 onTap: provider.savePartialSession,
                                 child: Padding(
-                                  padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 24),
+                                  padding: const EdgeInsets.symmetric(
+                                    horizontal: 24,
+                                    vertical: 24,
+                                  ),
                                   child: Text(
-                                    'save',
+                                    context.l10n.save,
                                     style: AppTheme.outfitThin.copyWith(
                                       fontSize: 24,
                                       letterSpacing: 2,
@@ -515,7 +550,7 @@ class TimerScreenContent extends StatelessWidget {
                 fontSize: 48,
                 color: AppTheme.gray,
               ),
-              suffixText: 'min',
+              suffixText: context.l10n.minutesSuffix,
               suffixStyle: AppTheme.outfitLight.copyWith(
                 fontSize: 16,
                 color: AppTheme.gray,
